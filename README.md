@@ -1,1 +1,1 @@
-# -
+# Proektnyi practicum
